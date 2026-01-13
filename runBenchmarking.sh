@@ -14,7 +14,7 @@ GPU_CONF="--conf spark.plugins=com.nvidia.spark.SQLPlugin --conf spark.sql.shuff
 
 # List of benchmark scripts (adjust filenames/paths as necessary)
 # BENCHMARKS=(groupby_benchmark.py join_benchmark.py filter_benchmark.py map_benchmark.py sort_benchmark.py)
-BENCHMARKS=(groupby_benchmark.py map_benchmark.py)
+BENCHMARKS=(groupby_benchmark.py sort_benchmark.py map_benchmark.py)
 
 # File to store benchmark outputs and summary
 LOGFILE="benchmark_results.txt"

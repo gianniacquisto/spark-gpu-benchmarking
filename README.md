@@ -36,6 +36,17 @@ The results of the benchmarks will be stored in `benchmark_results.txt` and `tim
 -   RAPIDS accelerator library for Spark: [Download rapids-4-spark_2.12-24.12.1.jar](https://repo1.maven.org/maven2/com/nvidia/rapids-4-spark_2.12/24.12.1/rapids-4-spark_2.12-24.12.1.jar)
 -   cuDF library for GPU dataframes: [Download cudf-25.02.0.jar](https://repo1.maven.org/maven2/ai/rapids/cudf/25.02.0/cudf-25.02.0.jar)
 
+## Setup
+
+https://docs.nvidia.com/spark-rapids/user-guide/latest/getting-started/on-premise.html
+
+I recommend running the following to setup nvidia drivers if using Ubuntu
+
+```sh
+sudo ubuntu-drivers autoinstall
+sudo reboot
+```
+
 ## License
 
 This project is licensed under the MIT License.
